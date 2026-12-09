@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Power BI temporary / autorecovery files
+*.pbix.bak
+*.tmp
+.pbi/
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
